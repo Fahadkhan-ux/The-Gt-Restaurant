@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The GT Road</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Poppins;
+        }
+
+        body {
+            background:
+                linear-gradient(180deg,
+                    #5a3a26 20%,
+                    #1c120b 40%,
+                    #0b0b0b 120%);
+        }
+
+        /* Navbar */
+
+        nav {
+            position: fixed;
+            width: 100%;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+        }
+
+        .menu {
+            display: flex;
+            gap: 25px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Hero */
+
+        .hero {
+            height: 100vh;
+            background: url("\img1.webp") no-repeat;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-box {
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(20px);
+            padding: 40px;
+            border-radius: 20px;
+        }
+
+        /* Menu */
+
+        .section {
+            padding: 80px 8%;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            display: block;
+        }
+
+        .price {
+            padding: 15px;
+        }
+
+        /* Booking */
+
+        .form {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            padding: 20px;
+            border-radius: 20px;
+        }
+
+        input,
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        button {
+            background: #ff9800;
+            color: white;
+        }
+
+        /* Mobile */
+
+        .hamburger {
+            display: none;
+        }
+
+        @media(max-width:768px) {
+
+            .menu {
+                display: none;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+        }
+
+        .contact-box {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .phone {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(20px);
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 18px;
+            color: white;
+            box-shadow: 0 0 20px rgba(255, 150, 50, 0.2);
+        }
+
+        .phone a {
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <h2>The GT Road</h2>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#booking">Booking</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-box">
+            <h1>The GT Road</h1>
+            <p>Authentic BBQ Experience</p>
+        </div>
+
+    </section>
+
+    <section class="section" id="menu">
+
+        <h2>Our Menu</h2>
+        <br>
+
+        <div class="grid">
+
+            <div class="card">
+                <img src="\img2.webp">
+                <div class="price">BBQ Special ₹699</div>
+            </div>
+
+            <div class="card">
+                <img src="\img3.webp">
+                <div class="price">Dessert Buffet ₹299</div>
+            </div>
+
+            <div class="card">
+                <img src="\img4.jpg">
+                <div class="price">Royal Thali ₹599</div>
+            </div>
+
+            <div class="card">
+                <img src="\img5.png">
+                <div class="price">Sweet Platter ₹249</div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section" id="booking">
+
+        <h2>Reserve Table</h2>
+
+        <div class="form">
+
+            <input type="text" placeholder="Name">
+            <input type="text" placeholder="Phone">
+            <input type="date">
+            <input type="time">
+
+            <button>Book Now</button>
+
+        </div>
+
+    </section>
+
+    <section class="section" id="contact">
+
+        <h2>Location</h2>
+
+        <iframe src="https://maps.google.com/maps?q=connaught%20place%20delhi&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="400">
+        </iframe>
+
+        <div class="contact-box">
+
+            <div class="phone">
+                📞 +91 93102 88808
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>
